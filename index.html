@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>智慧城市政策日报 - 2026年8月17日</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chartjs-plugin-datalabels@2.2.0"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js"></script>
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-brand">
+            <span class="nav-icon">&#127970;</span>
+            <span class="nav-title">智慧城市政策日报</span>
+            <span class="nav-date">2026年8月17日</span>
+        </div>
+        <div class="nav-menu">
+            <button class="nav-btn active" data-page="domestic">国内政策</button>
+            <button class="nav-btn" data-page="international">国外政策</button>
+            <button class="nav-btn" data-page="analysis">数据分析</button>
+            <button class="nav-btn" id="pdfBtn">导出PDF</button>
+        </div>
+    </nav>
+
+    <main id="mainContent">
+        <!-- 国内政策页 -->
+        <section id="domestic" class="page active">
+            <div class="page-header">
+                <h1>国内智慧城市政策</h1>
+                <p class="subtitle">2026年8月政策发布动态与深度分析</p>
+            </div>
+
+            <div class="timeline-section">
+                <h2>今日政策发布时间线</h2>
+                <div class="timeline" id="domesticTimeline"></div>
+            </div>
+
+            <div class="policy-section">
+                <h2>本月国内政策详细列表</h2>
+                <div class="policy-filters">
+                    <button class="filter-btn active" data-filter="all">全部</button>
+                    <button class="filter-btn" data-filter="national">国家政策</button>
+                    <button class="filter-btn" data-filter="local">地方政策</button>
+                </div>
+                <div class="policy-list" id="domesticPolicyList"></div>
+            </div>
+        </section>
+
+        <!-- 国外政策页 -->
+        <section id="international" class="page">
+            <div class="page-header">
+                <h1>国外智慧城市政策</h1>
+                <p class="subtitle">2026年8月全球智慧城市政策动态</p>
+            </div>
+
+            <div class="timeline-section">
+                <h2>今日政策发布时间线</h2>
+                <div class="timeline" id="internationalTimeline"></div>
+            </div>
+
+            <div class="policy-section">
+                <h2>本月国外政策详细列表</h2>
+                <div class="policy-list" id="internationalPolicyList"></div>
+            </div>
+        </section>
+
+        <!-- 数据分析页 -->
+        <section id="analysis" class="page">
+            <div class="page-header">
+                <h1>政策数据分析</h1>
+                <p class="subtitle">关键词提取、趋势对比与热点分析</p>
+            </div>
+
+            <div class="analysis-grid">
+                <div class="analysis-card">
+                    <h3>政策关键词频率</h3>
+                    <div class="chart-container">
+                        <canvas id="keywordChart"></canvas>
+                    </div>
+                </div>
+                <div class="analysis-card">
+                    <h3>政策发布趋势（近6个月）</h3>
+                    <div class="chart-container">
+                        <canvas id="trendChart"></canvas>
+                    </div>
+                </div>
+                <div class="analysis-card full-width">
+                    <h3>热点建设内容分布</h3>
+                    <div class="chart-container">
+                        <canvas id="hotspotChart"></canvas>
+                    </div>
+                </div>
+                <div class="analysis-card full-width">
+                    <h3>国内vs国外政策关注点对比</h3>
+                    <div class="chart-container">
+                        <canvas id="compareChart"></canvas>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <p>智慧城市政策日报 | 数据更新时间：2026-08-17 | 数据来源：政府官网、权威媒体</p>
+    </footer>
+
+    <script src="js/app.js"></script>
+    <script src="js/charts.js"></script>
+</body>
+</html>
